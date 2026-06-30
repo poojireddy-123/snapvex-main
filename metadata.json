@@ -1,0 +1,6 @@
+{
+  "name": "SnapveX",
+  "description": "Enterprise-grade AI-powered Photography Studio CRM and Media Management Platform with multi-role dashboards, dual-storage simulation, and CRM modules.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
